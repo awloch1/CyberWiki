@@ -11,3 +11,9 @@
 **Integrity** means ensuring that data has not been altered, corrupted, or tampered with without detection.
 
 **Confidentiality** means ensuring that information is accessible only to **authorized** people or systems.
+
+XOR properties:
+- Commutative: A ⊕ B = B ⊕ A
+- Associative:  A ⊕ (B ⊕ C) = (A ⊕ B) ⊕ C
+- Identity: A ⊕ 0 = A
+- Self-Inverse: A ⊕ A = 0

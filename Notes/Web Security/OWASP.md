@@ -32,7 +32,7 @@ Insecure design happens when flawed logic or architecture is built into a system
 - Weak business logic controls, like recovery or approval flows
 - Missing guardrails for LLMs and automation agents
 
-### A07: Authentication F ailures
+### A07: Authentication Failures
 Authentication Failures happen when an application can’t reliably verify or bind a user’s identity. Common issues include
 - No account lockout or rate limiting (brute-force attacks)
 - Sessions that never expire

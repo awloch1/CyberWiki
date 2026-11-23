@@ -27,7 +27,7 @@ SQL injection (SQLi) is a web security vulnerability that allows an attacker to 
 
 - **Out-of-Band SQL Injection**
 
-- **Second-Order SQL Injection** - Second-order SQL injection occurs when the application takes user input from an HTTP request and stores it for future use
+- **Second-Order SQL Injection** - Second-order SQL injection occurs when the application takes user input from an HTTP request and stores it for future use.
 
 ### How to prevent SQL injection
 SQL injection can be prevented by using **parameterized queries (prepared statements)** instead of building SQL queries with string concatenation. This keeps user input separate from the SQL code and treats it only as data.
